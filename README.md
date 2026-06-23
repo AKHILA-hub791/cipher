@@ -1,7 +1,4 @@
-Here is a clean, professional, yet completely authentic README.md file designed specifically for your project. It explains the project clearly from the perspective of a 12th-grade student mastering practical cryptography, which is exactly what reviewers like to see.
 
-📝 Your README.md File Contents
-Copy and paste this text directly into your README.md file:
 
 Markdown
 # SecureTextEngine: Practical AES-256-GCM Text Encryption Playground
